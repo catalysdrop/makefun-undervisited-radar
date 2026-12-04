@@ -44,7 +44,8 @@ games, 68 breakouts) and are constants in `main.py`.
 
 ```sh
 # Grader layout: one case mounted at /input, answer at /output
-INPUT_DIR=/tmp/in OUTPUT_DIR=/tmp/out python3 main.py
+# (the harness also names them MAKEFUN_INPUT_DIR / MAKEFUN_OUTPUT_DIR)
+MAKEFUN_INPUT_DIR=/tmp/in MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 
 # Or a single file, or stdin/stdout
 python3 main.py --input snapshot.json --output answer.json

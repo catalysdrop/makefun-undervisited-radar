@@ -315,8 +315,8 @@ def main(argv):
         else:
             i += 1
 
-    input_dir = os.environ.get("INPUT_DIR", "/input")
-    output_dir = os.environ.get("OUTPUT_DIR", "/output")
+    input_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     case_id = None
     raw = None
 
